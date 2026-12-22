@@ -62,3 +62,9 @@ The default suite exercises the Context Firewall in isolation and performs synta
 The initial packages were extracted from the SISO Agent Base warehouse on 2026-07-30. Machine-specific launchd files, runtime state, credentials, and private fixture paths were deliberately excluded. See [`PROVENANCE.md`](PROVENANCE.md).
 
 MIT licensed. Experimental status is about operational readiness, not source availability.
+
+<!-- siso-os:ask -->
+---
+
+Want this set up for your business? [Talk to us](https://www.sisolabs.space/book-demo/?for=software&from=siso-agent-integrations)
+<!-- /siso-os:ask -->
