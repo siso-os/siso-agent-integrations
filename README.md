@@ -23,6 +23,23 @@ Experimental runtime adapters with explicit safety, evidence, promotion, and rol
 
 This repository is the public source home for integrations that are useful across the SISO Agent Stack but are not core runtime dependencies. An adapter remains experimental until its own promotion gate passes.
 
+<!-- siso-bigger:start siso-agent-integrations. Written by bigger.py from bigger.json in SISO's platform repo. Edit it there, not here. -->
+## The bigger picture
+
+<a href="https://www.sisolabs.space/ecosystem/zoom/#siso-agent-integrations"><picture><source media="(max-width: 600px)" srcset="https://www.sisolabs.space/ecosystem/zoom/siso-agent-integrations-phone.svg"><img src="https://www.sisolabs.space/ecosystem/zoom/siso-agent-integrations.svg" width="820" alt="A slow zoom out from Agent Integrations, to the part of SISO it belongs to, to all seven parts, to every kind of business."></picture></a>
+
+Agents are going to run a lot of the world's businesses. They'll need software that's right, tools they can trust, and somewhere to look things up. We build those parts, in the open where we can, and each one makes the others better. The aim: any business says how it works, and gets a system of its own.
+
+| | Agent Integrations |
+|---|---|
+| **Where it fits** | One of seven tools in Agent Kit, which makes the agents good. |
+| **Today** | Experiments, off until you switch them on. One measures how much of a conversation an agent could safely leave out. |
+| **At 100 times the size** | Any agent works with any model, and sends only what the job needs. |
+| **The impossible job** | The best mind for every job, for close to nothing. |
+
+The last two rows are where we're heading, not what it does yet. [See how all the parts fit together](https://www.sisolabs.space/ecosystem/).
+<!-- siso-bigger:end -->
+
 ## Packages
 
 | Package | Current state | Purpose |
