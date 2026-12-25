@@ -32,7 +32,7 @@ Agents are going to run a lot of the world's businesses. They'll need software t
 
 | | Agent Integrations |
 |---|---|
-| **Where it fits** | One of seven tools in Agent Kit, which makes the agents good. |
+| **Where it fits** | One of eight tools in Agent Kit, which makes the agents good. |
 | **Today** | Experiments, off until you switch them on. One measures how much of a conversation an agent could safely leave out. |
 | **At 100 times the size** | Any agent works with any model, and sends only what the job needs. |
 | **The impossible job** | The best mind for every job, for close to nothing. |
