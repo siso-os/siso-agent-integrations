@@ -69,7 +69,7 @@ request content in the redirected runtime log:
 
 ```bash
 HEADROOM_BIN=/path/to/venv/bin/headroom \
-  node integrations/headroom/smoke-oracle-sidecar.mjs
+  node adapters/packages/headroom/smoke-oracle-sidecar.mjs
 ```
 
 After the isolated proof passes, the live promotion gate runs 20 transformed
@@ -78,7 +78,7 @@ usage/cache/latency numbers only and rejects provider errors, missing
 compression, or request content in the sidecar runtime:
 
 ```bash
-node integrations/headroom/smoke-live-canary.mjs
+node adapters/packages/headroom/smoke-live-canary.mjs
 ```
 
 ## Optional persistent Codex route
