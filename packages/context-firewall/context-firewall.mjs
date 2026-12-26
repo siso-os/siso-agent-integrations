@@ -2,12 +2,12 @@
 
 import http from "node:http";
 import https from "node:https";
-import { constants as fsConstants } from "node:fs";
+import { constants as fsConstants, existsSync, realpathSync } from "node:fs";
 import { lstat, mkdir, open, rename } from "node:fs/promises";
 import { homedir } from "node:os";
 import { dirname, join } from "node:path";
 import { performance } from "node:perf_hooks";
-import { pathToFileURL } from "node:url";
+import { fileURLToPath } from "node:url";
 
 import { estimateProviderPayloadMetrics } from "../context-core/provider-filter.js";
 import { filterContextMessages, messageText } from "../context-core/filter.js";
@@ -651,8 +651,7 @@ function main() {
   }
 }
 
-const invokedDirectly = process.argv[1]
-  && pathToFileURL(process.argv[1]).href === import.meta.url;
+const invokedDirectly = Boolean(process.argv[1] && existsSync(process.argv[1]) && realpathSync(process.argv[1]) === realpathSync(fileURLToPath(import.meta.url)));
 if (invokedDirectly) {
   try {
     main();
